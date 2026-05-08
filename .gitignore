@@ -1,0 +1,14 @@
+.env
+.venv/
+discordvenv/
+__pycache__/
+__pycache__/bot.cpython-310.pyc
+__pycache__/responses.cpython-310.pyc
+voice_recv_smoketest.py
+listening_smoketest.py
+__pycache__/responses.cpython-310.pyc
+__pycache__/bot.cpython-310.pyc
+__pycache__/
+*.pyc
+deletions/
+output.mp4
