@@ -1,14 +1,35 @@
+# Environment variables and local secrets
 .env
+local_model/.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.Python
+env/
+venv/
 .venv/
 discordvenv/
-__pycache__/
-__pycache__/bot.cpython-310.pyc
-__pycache__/responses.cpython-310.pyc
-voice_recv_smoketest.py
-listening_smoketest.py
-__pycache__/responses.cpython-310.pyc
-__pycache__/bot.cpython-310.pyc
-__pycache__/
-*.pyc
+
+# Runtime state
+buddy_data.json
+model_settings.json
 deletions/
-output.mp4
+*.log
+
+# Downloaded / generated media
+*.mp4
+!videos/overwatch.mp4
+*.m4a
+*.wav
+*.webm
+output.txt
+
+# Local model weights (downloaded on first use)
+local_model/kokoro_models/
+local_model/output/
+
+# Editor configs
+.vscode/
+.idea/
+.DS_Store

@@ -34,21 +34,19 @@ def flopper_disengage(user):
     return user.name
 
 
-# Populate birthdays with your own non-sensitive IDs if you want to enable greetings.
-BIRTHDAYS = {
-    # "user_id_here": (2, 25, 1995),
-}
+import config
 
 
 def birthday_greeting(user, age):
-    return f"Happy birthday, {user.name}! You are {age} today."
+    return f"Happy birthday, {user.name}! You are {age} today!"
 
 
 def check_today_birthdays():
     today = datetime.now()
     todays_birthdays = []
+    birthday_data = getattr(config, "BIRTHDAYS", {})
 
-    for user_id, (month, day, birth_year) in BIRTHDAYS.items():
+    for user_id, (month, day, birth_year) in birthday_data.items():
         if today.month == month and today.day == day:
             age = today.year - birth_year
             todays_birthdays.append((user_id, age))
